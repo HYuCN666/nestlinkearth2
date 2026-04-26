@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
+
+  --color-mint-white: #F0FDF4;
+  --color-sun-amber: #FBC02D;
+  --color-leaf-green: #4CAF50;
+  --color-leaf-green-700: #388E3C;
+  --color-leaf-green-900: #1B5E20;
+  --color-teal-ocean: #00ACC1;
+  --color-stone-beige: #D7CCC8;
+  --color-stone-beige-900: #3E2723;
+  --color-stone-beige-700: #5D4037;
+  --color-ink: #2D3436;
+}
+
+@layer base {
+  body {
+    @apply bg-mint-white text-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-extrabold tracking-tight text-[#1a1a1a];
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
